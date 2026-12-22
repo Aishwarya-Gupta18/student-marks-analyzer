@@ -17,7 +17,7 @@ Student Marks Report
 Students: 5
 Average: 86.00
 Median: 88.00
-Highest: 95.00 (Riya)
+Highest: 95.00 (Anushka)
 Lowest: 74.00
 ```
 
